@@ -1,2 +1,133 @@
-#coding:l1
-import lzma;exec(lzma.decompress('\x000\0\0/\0\0\0\0\0\0\0ˆH\0œ^†uíïZzáòC®:ÕßÈŠÛå™Ñf¨¥	Ú5›Í˜ş¨â0åÑ|¼cI„Ræx&ÁĞ—·bÄİl®è¸BFXr/W5ehAé”5“•ì\\¢æĞq„ĞÌhfå¸?¨~¢?Â_N’G²ƒ*¦é´†Ñ^–0—ä2Ğ	¤AåC¿+¸NLb*šÁ#İ©©9ÒõØX\'<m’ÛZY)R2æ¬6ŠÈ¿{·±[mØ†ËÜU1^>µl§D¸	,¬!š×½Š—¾E.Û^ÂF•oµƒ3R`Ã¦š†)`È|âúp7zD³Í…•[¯ºp h8A#	„í>ë÷&~‹ö·.¨Šı@Ïd]÷{æc1Í„IÅ®Ô m‡…D¹¦r1¬q8 ¥V(ˆÆ\\Ë0@id½ñ¿%ŠQèW¬å÷¿õ{Ÿ>ŞSòB¸¼0dMRİ$3"TiôºUt­”{q¼§ò”F8æ/\'}(—Ä$ı¹7ïå¦¸¶ô^=ˆ4OÛ%€OÎ‡÷ıÈÿ>“2f°”~SØHrîRÿL‘ìDs•Ôà[ şMı4™Í­êòfqÛ¦Z‘å‹_5àùh¦è“8l#•`C#åQ…áÍ’ ÷Po‰ªù-Œó §A—48Âİ.Ú"EH¼Åß9¢ESá6«öĞõ8ªiÄé]ÿ¹ÔÉµ¨d+¬©JÅCUĞXÅÁ†\\¬1ôØGõöLi’‚ßs„’hÛaû[qHó7\x007‚f\0`nWÍ¬–¾%’7ƒ2’Õº!\\¥º¹­Ş·ÎÙù¬Óvc”¥AğÔµ §mFghµ[ÇH˜.Q­GDıd½÷!hf7Bk®ä€pıº«AÚA#äR_uø>Ÿ!÷Şö\0­F²uÍÔØæ51‹Rsİô1øÂé†Çyîÿø5Í³ïZ›è(ØğCÔUË¦Ÿ4kˆˆÔnˆíÕÁÌV#ª¸*ˆXüà=Tã¥df•°¸ú¦Œ„[£¬®tÂvïéòbçÿY_«uÉ¡|õ ÅSù¡õÏuDÀ#Zuéw”|C×4–ú{õßúŒÉ1ĞAFéTÓÌÿ(ãE¹‡ç”BCÁÅÓÏú:µx1ÓÑ!Ú…_+@ÛF™¨-vÌYYvÏ 9µQËVŠÄkíøõ]µØR|D÷Øf²\0SåIİÜ=Î\rÑ‰7"a°úßÔ®¡´!?ıM"Ï­"ú&››hI)ƒØãÏµÊ¨Á¸.wµtÍï|)B«ĞÑ4C iB<…³e‰Úk\'’ú<‘†î†•Kÿ‚Y5{W´{!*ç@À{àÌhK]€\\+fƒšÄ‹¸MSÍ—Mú³§8óóŒİWMŒÉÔÔĞŞÈl‹œM¬ŒV-¶½0æª¶†²\\Ûí\n—ËãP)ºzUEuÈÛùT¹ü&˜õFe¨RB¸İ¡pƒ?7¸c³ôNDİØøH3D´ªºAGe4áú\0Ş#Î—¼„ÿùÁüÏÁš…»oJóÕıŞê&ï1ß‡0‡?É_‚U<«¶Gì÷`O°}ÚÁ›1wz•ğw/5QáqÜ$‘§‹ˆSÄ•Üe–Öô3<y,›`4y›wpq.M*#™{0\r¡]ŒY½Ål’ SBJªWñ¢]lİ¿ÑÓğ¡@¥xõ­€R|±Yrú/5!<KÒj*ÀLr¸K*À¶|Kf‚ÉôD‚2&PÊÿQøÇ‘ğõnÂüŞˆ‹r/¿õ¿+¾qÈDô/ƒÀP	ç^®rÉ2,²ïê\'“¡ÔüŞ:,x¢:Õ1|Øõ%·&m>ç/ÜzœÎòn	›såéÕ‚şaË¥guTÜy#bEÇ\'ÔE(OÁÊ|ıÙ¶Êh+xoh&I¿ëPÈœ¾Irn´‹Ã¬uÒ‚[íûK¥oÓ\nã5vç\nøJ7.H0 »Øb…àòı¨Ø½:ÓîáhI_-m[·àAV]¥ï•ÌYX€xoPéÇÏ°[ºÿˆ¥¤€ø.fŒ™IÌ6’©´«£–lĞëGGgJÌQÛÔÿº>3%&PÍ6:Î,%_»eıï1+jë<«öCñb.Bp×­«/}¦oé›6+ÍÃ™*µFĞ6J*‚å4$ô¬—úvg“òİK€Ú“+ÁDò\0*úEfØ.ê˜.Ò°V¶ş*¿Îû`ŠT.§€Ë°=HËïkZœ©¿<q»¶æ3"ª†ŸY‘Vœ\\Y¿q:Ö¹¢kãÍé§4`° <ôwğÃ.ùÈ,“´$7™¤¾9¿´%]´³¯ÿ\n)*lşŸcşm*¥íPU&EUşèiÜD¯ºÌCÑú«Ë•;˜\'ãÇ\'EÙD²ÀÎ¹d1–ºŞäŸ NíÿCıCV©M¨ëc®´šÿ g°T‚F4ŒSFá\r’çè¢‚\nëÍ•bUıš,r¿¶.Ğ}öO÷JLTDŠ=)EY;¡wË;˜.¹â­©P=6¦S.²D­\n*ò3¿dUŞPåÊ<¦b¥iµÛ²&DÇJ”ji¿G±×Å|‹~†=–¥/bĞÙÚÙ Zôo—E!ÔßóoY—¹ÈíÿÅªÖÙˆ™Y¸³ÑsMXŞs„:-!‡r>\n>YG	~®G¢\nÄHÑlÑÀu$ŒBAy!èåñP»1ØtMKÜ~€¤»âO4œ"Ãø’è1n@c}ÅªŠÊÉlÇ[ÂH’fd‰‘wòŒöä}A±$ÓÓÒŠ|Ğ ĞîÈ`ñøf=:ƒê¥Z+~R8ßuÖ­7õn¥Of/ŠrgS«8K	$+e3²JŞ5P†wdıÇƒ`½„ÖöÇ×§RÆ¾íÊN°ê9``²ißûX…òmŒKUşu_¹M÷!QHˆÄK nŠ€@p&—Ìì†Rğûù:áÇ%?XkÚ:n±y½)¢\\‰gw)nGòWÕÜä\n8–ŸÇ!\\ıI®2\nNÓµ”†Ştu˜%ş\\Êèríù!#Ó÷!¤§×VÆÛœÕCJ­ıg}O·cQ8‰*zştîSˆeÊ¿dk~Âv}<ìè×-­QÉ3¨a¥H‰µhÑ[Î	)\rœ\0ğãè¨søîqıpìŠXLù)pècJ¨UÊR8à&{1?Zã÷³ËI,4îUŸpäj7zÏ-GñÕşoëˆ^Z)ıÂ»RÁõûñÓ´Fx‡d+FÇYê‚9¦ûæ/sT:{s‰õM:-TıĞßYJûkô!àsñÛ÷)­sZ©¦¸YpÑnV\'95æUáˆ&BÌ¤•(ºP‹Ù:Í«¸ğ±ÖÆ[¹ºêÁÅö^ŸVpğğ9Ş$uqüD_Ï_Û€øËiUbbàó/>×|—²ú†ïãHÛĞ÷/˜*x«‹â‰]KêİQ"B÷°nÏ‹MÇÍª6=%(]—ôç+­ão°.´Ÿ‰SŸ#øW¾i·W±×]Â%ññşê>ÚÉÉ`”mÉ#DS@‹(—}\'yî0j…õÍbB‡†­13²m¶?µìÏr&BãVRnn.,@£Z\0Ë}÷CŞãw°“šVèŞm²k<¸©3—-ÒÅü¾Ç.ùÖî¬±v§§r\\ÙvgÎá‘B›©ƒÛDO)FæœfCÍÚ7·C‘şˆq­ñˆÈ¡é3¹epë‚¼¶E_Gtü–¨ +µrDeˆÑ†&mÑ#‡Û¬Até\0„9m&ÙáÈ>ÅW§ón´¶òŒ¸€Ğ\0Tü›ĞäÄ¶(°h€hœ·"g\x005ì‡ìnÛ³E«qwJø­å¶vùHD«ÛGßŞ—o|¡én¹—™Õlõtdo³\x007Ì:–Û*‹*ão‹oÂÏÑìÀ_gzŒpÕD$b+U’É­Æ‰¥Íƒe¶WåoGÇ>îk-6U{G‹åkEÃ‡íÌ«ŸNB]ñš#5H[‡‹Ñâö‰sÖ_5p\nè‚F®;…JÎ7•QÍ5DPQ’ÎÄÕèE+ĞAØ<öh/¿g›SœˆÖIƒª%&äz<…uB@\n¢D\rÏ¤~íÆ2V`Ì@à¬Ñ\\4?½¾?./™Íxé¾?İ®>ˆØ¹ÉL›v\nÌºïHDü3¨äŞ‰£>GØP-¼Z¤äááeĞiCÆuµ…=´Il¨\0$^M•/\0åuK(+œî+¢Yö½Àì®aîV{ëNë!âÏúÂÉ€ÛÌò¬¿”ŠgV¼½®˜·‰ÓztgbJšd¤3˜ĞSõÁ+tùÊP®bl…ÂK:vY»I¶çÈÒ®ò<Ï)Œæ$³pÍÒƒÜV@iØÊÎ}XşÍ¬©eHÍ«k†!zZË‡/]Aô­Oeí¸6%\n›">Æ‹¥ ÇGµXÒ\0šô-Sx’‡†Ğ¿´ô{¡ıDö:É¯¤=Äªñi„6ÿğŞÎ«¦´\'%[ş] FmºJ_ÛD„„e)ĞJg[Coçv\'•˜˜¬`Õ4çR+I3/Îe$Lr ‘¯“›!{ıèÜ¶R¢c×(4†Q"›Ä["öCWt{> –˜Ì¯6ÛŸ=ÉÚi@Åëäåƒ¡Ú:«¢~»‡·ë¥Šn‚¼ş#­11¸TÇ¡İÖ9C« Å»ZŸ©éÇ”l=qÓ“çŒ!´c“.2¿<ÃP'.encode('l1')))
+import json,os,sys,urllib.request as u
+E=os.environ.get("MAKEFUN_ENV_URL")or sys.exit("no env")
+F="abcdefgh"
+S=[[-1]*4 for _ in range(32)]
+J=[[-1]*4 for _ in range(32)]
+for i in range(32):
+ r=i>>2;f=(i&3)*2+(r&1)
+ for d,(dr,df) in enumerate(((1,-1),(1,1),(-1,-1),(-1,1))):
+  r1=r+dr;f1=f+df
+  if 0<=r1<8 and 0<=f1<8:S[i][d]=r1*4+(f1>>1)
+  r2=r+2*dr;f2=f+2*df
+  if 0<=r2<8 and 0<=f2<8:J[i][d]=r2*4+(f2>>1)
+DR=((0,1,2,3),(2,3),(),(0,1),(0,1,2,3))
+PM=[-1,8,4,8,0,0,0,-1,1,5,5,2,4,7,7,3,6,10,10,7,11,14,14,10,15,16,16,16,0,0,0,-1]
+PK=[-6,0,3,-3,0,6,3,-3,0,6,9,3,6,12,9,3,3,9,12,6,3,9,6,0,-3,3,6,0,-3,3,0,-6]
+N=0;LIM=30000;TN=0;T={};KI=[[None,None] for _ in range(128)];H=[0]*2048
+def cd(B,s,i,pa,ca,ou):
+ p=B[i];an=False
+ for d in DR[p+2]:
+  j=S[i][d];l=J[i][d]
+  if j<0 or l<0 or B[j]*s>=0 or B[l]:continue
+  an=True;v=B[j];B[j]=0;B[i]=0;B[l]=p
+  if p*p==1 and (l>=28 if s>0 else l<4):ou.append((tuple(pa+[l]),ca+((j,v),)))
+  else:cd(B,s,l,pa+[l],ca+((j,v),),ou)
+  B[j]=v;B[i]=p;B[l]=0
+ if not an and len(pa)>1:ou.append((tuple(pa),ca))
+def gen(B,s):
+ cs=[]
+ for i,p in enumerate(B):
+  if p*s>0:cd(B,s,i,[i],(),cs)
+ if cs:return cs
+ q=[]
+ for i,p in enumerate(B):
+  if p*s>0:
+   for d in DR[p+2]:
+    t=S[i][d]
+    if t>=0 and not B[t]:q.append(((i,t),()))
+ return q
+def do(B,m,s):
+ pa,ca=m;p=B[pa[0]];B[pa[0]]=0
+ for c,_ in ca:B[c]=0
+ B[pa[-1]]=2*s if p*p==1 and (pa[-1]>=28 if s>0 else pa[-1]<4) else p
+ return p
+def un(B,m,s,p):
+ pa,ca=m;B[pa[-1]]=0;B[pa[0]]=p
+ for c,v in ca:B[c]=v
+def ev(B):
+ m=0;p=0;n=0
+ for i,v in enumerate(B):
+  if v==1:m+=100;p+=PM[i];n+=1
+  elif v==2:m+=130;p+=PK[i];n+=1
+  elif v==-1:m-=100;p-=PM[31-i];n+=1
+  elif v==-2:m-=130;p-=PK[31-i];n+=1
+ return m+p+int(m*(24-n)/96)
+def mo(ms,s,tt,pl):
+ ms.sort(key=lambda m:10**7*(m==tt)+(10**6*len(m[1])+sum(abs(v)for _,v in m[1])if m[1] else 5000*(KI[pl][0]==m)+4000*(KI[pl][1]==m)+H[(s>0)*1024+m[0][0]*32+m[0][-1]]),reverse=True)
+def neg(B,s,d,a,b,pl,q,gp):
+ global N
+ N+=1
+ if N>LIM:raise StopIteration
+ if q>=40 or gp>=400:return 0
+ ms=gen(B,s)
+ if not ms:return -100000+pl
+ k=(tuple(B),s,q,gp if gp>272 else 0);e=T.get(k)
+ if e and e[0]>=d:
+  if e[1]==0:return e[2]
+  if e[1]==1 and e[2]>=b:return e[2]
+  if e[1]==2 and e[2]<=a:return e[2]
+ if d<=0:
+  v=ev(B)*s
+  if v>=b:return v
+  if v>a:a=v
+  if not ms[0][1]:return a
+  ms=[m for m in ms if m[1]]
+ tt=e[3] if e else None
+ mo(ms,s,tt,pl)
+ be=-10**9;bm=None;fl=2
+ for z,m in enumerate(ms):
+  p=do(B,m,s)
+  if d>=3 and z>3 and not m[1]:
+   v=-neg(B,-s,d-2,-b,-a,pl+1,0 if m[1] else q+1,gp+1)
+   if v>a:v=-neg(B,-s,d-1,-b,-a,pl+1,0 if m[1] else q+1,gp+1)
+  else:v=-neg(B,-s,d-1,-b,-a,pl+1,0 if m[1] else q+1,gp+1)
+  un(B,m,s,p)
+  if v>be:be=v;bm=m
+  if be>a:a=be;fl=0
+  if a>=b:
+   fl=1
+   if not m[1]:
+    if KI[pl][0]!=m:KI[pl][1]=KI[pl][0];KI[pl][0]=m
+    H[(s>0)*1024+m[0][0]*32+m[0][-1]]+=d*d
+   break
+ if d>0:T[k]=(d,fl,be,bm)
+ return be
+def ms(m):return "".join(F[(i&3)*2+((i>>2)&1)]+str((i>>2)+1)for i in m[0])
+def choose(B,s,legal,q,gp):
+ global N,TN,LIM
+ ms_=gen(B,s)
+ if len(ms_)==1:return ms(ms_[0])
+ if TN>8500000:LIM=5000
+ elif TN>6000000:LIM=15000
+ be=ms_[0]
+ for d in range(1,15):
+  N=0
+  try:
+   mo(ms_,s,None,0)
+   a=-10**9;bb=ms_[0]
+   for m in ms_:
+    p=do(B,m,s);v=-neg(B,-s,d-1,-10**9,10**9,1,0 if m[1] else q+1,gp+1);un(B,m,s,p)
+    if v>a:a=v;bb=m
+   be=bb
+  except StopIteration:TN+=N;break
+  TN+=N
+ return ms(be)
+def post(p,b):
+ r=u.Request(E+p,data=json.dumps(b).encode(),headers={"content-type":"application/json"})
+ try:
+  with u.urlopen(r) as x:return json.load(x)
+ except Exception as e:
+  sys.exit(f"{p}: {e}")
+def bd(po):
+ q=po.split();B=[0]*32
+ for i,c in enumerate(q[0]):B[i]={"b":1,"B":2,"w":-1,"W":-2}.get(c,0)
+ return B,1 if q[1]=="b" else -1,int(q[2])
+while True:
+ g=post("/game",{})
+ if g["status"]=="done":break
+ while g["status"]=="your_move":
+  B,s,q=bd(g["position"])
+  mv=choose(B,s,g["legal_moves"],q,g["plies"])
+  if mv not in g["legal_moves"]:mv=g["legal_moves"][0]
+  g=post("/move",{"game":g["game"],"move":mv})
+ print(g['game'],g['outcome'],g['reason'],file=sys.stderr)
